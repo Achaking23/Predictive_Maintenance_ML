@@ -212,7 +212,7 @@ Engineered features derived from domain knowledge:
 ## 💡 Key Insights
 
 ### 1. 🎯 Three of five failure types are highly predictable
-**HDF, PWF, and OSF** can be detected with F1 > 0.85. A real-time monitoring system using **Gradient Boosting** can predict these reliably, enabling preventive maintenance that reduces unplanned downtime by **80–90%** for these categories.
+**HDF, PWF, and OSF** can be detected with F1 > 0.85. A real-time monitoring system using **Gradient Boosting** could use these predictions to plan preventive maintenance. The effect on downtime was not measured in this project.
 
 ### 2. 🔧 Sensor priority: Torque is king
 The **torque_per_speed** ratio is the single most predictive feature (ANOVA F-score: **349.7**), followed by raw torque (299.7). **Product type has near-zero predictive power** (F-score: 1.52, p=0.22).
